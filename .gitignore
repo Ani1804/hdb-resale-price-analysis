@@ -1,0 +1,11 @@
+# Data (download with src/download_data.py instead of committing it)
+data/raw/*.csv
+data/processed/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
