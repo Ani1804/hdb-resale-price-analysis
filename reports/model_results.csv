@@ -1,0 +1,5 @@
+model,MAE (S$),RMSE (S$),MAPE (%),R2
+Baseline (median by flat type),173291,241955,22.35,-0.193
+Linear Regression,66768,93132,10.48,0.823
+Random Forest,43547,65687,6.36,0.912
+XGBoost,37541,55128,5.51,0.938
